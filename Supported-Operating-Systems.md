@@ -4,4 +4,4 @@
 | ----- | ------- |
 | Linux | amd64   |
 | Linux | arm32v7 |
-| linux | arm64v8 |
+| Linux | arm64v8 |
